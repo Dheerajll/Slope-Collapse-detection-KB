@@ -15,9 +15,9 @@
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
 - phase: Stage 0 - scientific and data feasibility (in progress)
-- task: Stage 0: event identity, station distance and target-day coverage checked
-- blocker: Archive-wide coverage, response stability and evaluation scope remain unverified
-- next: Define feasible Stage 0 scope and document target-day exposure before further analysis
+- task: Stage 0: manifest, coverage, gaps, responses, sources and data facts generated
+- blocker: Historical continuous coverage, response stability and evaluation scope remain unverified
+- next: Draft evaluation_scope.md with proposed dates, prior exposure and owner approval pending
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.

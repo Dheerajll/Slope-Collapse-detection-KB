@@ -76,3 +76,8 @@ DOC-003	VERIFIED	2026-12-24	EarthScope availability service and gap/availability
 E-001	reported	2026-12-24	KKN sampled coverage and target-day gaps
 E-002	verified with reported checks	2026-12-24	Tsangbu Ri identity, station distance and origin estimates
 E-003	reviewed	2026-12-24	Workflow proposal review and Stage 0 checkpoint
+E-004	reported	2026-12-24	Exploratory KKN historical day gap audit 2024-02-15
+D-010	proposed	2026-12-24	Stage 0 deliverables and evidence requirements
+D-010	accepted	2026-12-24	Stage 0 deliverables and evidence requirements
+E-005	reported	2026-12-24	Stage 0 coverage outputs and timing-offset review
+E-006	reported	2026-12-24	Stage 0 reusable artifacts generated from saved evidence
