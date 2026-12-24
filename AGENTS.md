@@ -15,9 +15,9 @@
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
 - phase: Stage 0 - scientific and data feasibility (in progress)
-- task: Stage 0: nine calibration candidates coverage-assessed; 106/126 strict daily passes, gaps and boundary flags retained provisionally
-- blocker: Exact joint usable time and boundary reconciliation pending; report-only coverage, response stability and final scope approval remain open
-- next: Check first report-only candidate 2020-08-10 to 2020-08-24 for coverage only; keep signals sealed from tuning. Reconcile calibration gap masks and boundaries before final exposure estimates.
+- task: Stage 0: calibration and report-only candidates coverage-assessed, 106/126 and 104/126 strict daily passes respectively; provisional
+- blocker: Joint usable durations, boundary handling, consistent coverage criteria, response stability and final scope approval remain open
+- next: NEXT SESSION TODO: Start with 2023-03-21 saved headers; calculate joint BHE/BHN/BHZ usable time and reconcile boundary timing. Extend to both partitions, then review uniform coverage criteria with owner before tuning.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.

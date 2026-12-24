@@ -85,3 +85,4 @@ D-011	proposed	2026-12-24	Season-balanced calibration and report-only allocation
 E-007	reported	2026-12-24	Candidate block manifest check and 2020-07-06 calibration-day probe
 D-011	accepted	2026-12-24	Season-balanced calibration and report-only allocation
 E-008	reported	2026-12-24	Calibration candidate coverage checkpoint: nine blocks
+E-009	reported	2026-12-24	Report-only coverage checkpoint: nine blocks
