@@ -15,9 +15,9 @@
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
 - phase: Stage 0 - scientific and data feasibility (in progress)
-- task: small, low-volume dataselect waveform-probe coverage check
-- blocker: full archive coverage and station-response history unverified
-- next: probe coverage with dataselect, then decide how to scale the census
+- task: Stage 0: event identity, station distance and target-day coverage checked
+- blocker: Archive-wide coverage, response stability and evaluation scope remain unverified
+- next: Define feasible Stage 0 scope and document target-day exposure before further analysis
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.

@@ -73,3 +73,6 @@ EXP-002	COMPLETED (target-interval metadata access check only)	2026-12-24	Target
 EXP-003	COMPLETED (unrestricted metadata listing only)	2026-12-24	All-time StationXML (owner-reported): one entry each BHE/BHN/BHZ from 2016-05-22, no end date; stability not proven
 EXP-004	COMPLETED (owner-reported response-field inspection)	2026-12-24	Response (owner-reported): 15 stages, m/s to counts, 6.36672E8 at 0.05 Hz, same on all 3 components
 DOC-003	VERIFIED	2026-12-24	EarthScope availability service and gap/availability metrics out since 2026-07-27
+E-001	reported	2026-12-24	KKN sampled coverage and target-day gaps
+E-002	verified with reported checks	2026-12-24	Tsangbu Ri identity, station distance and origin estimates
+E-003	reviewed	2026-12-24	Workflow proposal review and Stage 0 checkpoint
