@@ -1,0 +1,18 @@
+F-001	Continuous waveform data acquisition	PROPOSED	2026-12-22T00:00:00Z	records/features/F-001.md
+F-002	Instrument response correction	PROPOSED	2026-12-22T00:00:00Z	records/features/F-002.md
+F-003	Signal preprocessing pipeline	PROPOSED	2026-12-22T00:00:00Z	records/features/F-003.md
+F-004	STA/LTA candidate detector	PROPOSED	2026-12-22T00:00:00Z	records/features/F-004.md
+F-005	Physical signal feature extraction	PROPOSED	2026-12-22T00:00:00Z	records/features/F-005.md
+F-006	Three-class classification	PROPOSED	2026-12-22T00:00:00Z	records/features/F-006.md
+F-007	Logistic regression baseline	PROPOSED	2026-12-22T00:00:00Z	records/features/F-007.md
+F-008	LightGBM classifier	PROPOSED	2026-12-22T00:00:00Z	records/features/F-008.md
+F-009	Random forest comparison	PROPOSED	2026-12-22T00:00:00Z	records/features/F-009.md
+F-010	CNN classifier	PROPOSED	2026-12-22T00:00:00Z	records/features/F-010.md
+F-011	Probability calibration	PROPOSED	2026-12-22T00:00:00Z	records/features/F-011.md
+F-012	Alarm decision mechanism	PROPOSED	2026-12-22T00:00:00Z	records/features/F-012.md
+F-013	False-alarm evaluation	PROPOSED	2026-12-22T00:00:00Z	records/features/F-013.md
+F-014	External dataset validation	PROPOSED	2026-12-22T00:00:00Z	records/features/F-014.md
+F-015	Negative-control experiments	PROPOSED	2026-12-22T00:00:00Z	records/features/F-015.md
+F-016	Timed target-event replay	PROPOSED	2026-12-22T00:00:00Z	records/features/F-016.md
+F-017	Precursor catalogue recovery	PROPOSED	2026-12-22T00:00:00Z	records/features/F-017.md
+F-018	FastAPI demonstration interface	PROPOSED	2026-12-22T00:00:00Z	records/features/F-018.md

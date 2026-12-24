@@ -1,0 +1,75 @@
+D-001	ACCEPTED	2026-12-22	Overall project deliverable
+D-002	ACCEPTED	2026-12-22	Project working-time constraint
+D-003	ACCEPTED	2026-12-22	Adaptive research workflow
+D-004	ACCEPTED	2026-12-22	Persistent project-memory architecture
+D-005	MODIFIED (see D-006)	2026-12-22	Teaching and understanding protocol
+D-006	MODIFIED (see D-007)	2026-12-22	Task-first and efficient research collaboration
+D-007	MODIFIED (see D-009)	2026-12-22	Owner-controlled tools and task execution
+D-008	ACCEPTED	2026-12-22	Bottom-up explanations
+D-009	ACCEPTED	2026-12-22	Periodic project-memory maintenance
+F-001	PROPOSED	2026-12-22	Continuous waveform data acquisition
+F-002	PROPOSED	2026-12-22	Instrument response correction
+F-003	PROPOSED	2026-12-22	Signal preprocessing pipeline
+F-004	PROPOSED	2026-12-22	STA/LTA candidate detector
+F-005	PROPOSED	2026-12-22	Physical signal feature extraction
+F-006	PROPOSED	2026-12-22	Three-class classification
+F-007	PROPOSED	2026-12-22	Logistic regression baseline
+F-008	PROPOSED	2026-12-22	LightGBM classifier
+F-009	PROPOSED	2026-12-22	Random forest comparison
+F-010	PROPOSED	2026-12-22	CNN classifier
+F-011	PROPOSED	2026-12-22	Probability calibration
+F-012	PROPOSED	2026-12-22	Alarm decision mechanism
+F-013	PROPOSED	2026-12-22	False-alarm evaluation
+F-014	PROPOSED	2026-12-22	External dataset validation
+F-015	PROPOSED	2026-12-22	Negative-control experiments
+F-016	PROPOSED	2026-12-22	Timed target-event replay
+F-017	PROPOSED	2026-12-22	Precursor catalogue recovery
+F-018	PROPOSED	2026-12-22	FastAPI demonstration interface
+Q-001	OPEN	2026-12-22	KKN waveform availability
+Q-002	OPEN	2026-12-22	Instrument response availability
+Q-003	OPEN	2026-12-22	Target-event verification
+Q-004	OPEN	2026-12-22	External dataset accessibility
+Q-005	OPEN	2026-12-22	Dataset suitability for slope-collapse classification
+Q-006	OPEN	2026-12-22	Scientific differences between slope collapse and earthquakes
+Q-007	OPEN	2026-12-22	Detection methodology
+Q-008	OPEN	2026-12-22	Classification methodology
+Q-009	OPEN	2026-12-22	Evaluation and data leakage
+Q-010	OPEN	2026-12-22	False-alarm measurement
+Q-011	OPEN	2026-12-22	Detection delay
+Q-012	OPEN	2026-12-22	Eight-week feasibility
+EXP-001	COMPLETED (access smoke test only)	2026-12-22	One-minute NK.KKN waveform retrieval smoke test
+EXP-002	COMPLETED (target-interval metadata access check only)	2026-12-22	Target-minute NK.KKN response-metadata retrieval
+EXP-003	COMPLETED (unrestricted metadata listing only)	2026-12-22	Unrestricted-time NK.KKN channel/response epoch listing
+EXP-004	COMPLETED (owner-reported response-field inspection)	2026-12-22	Read KKN response sensitivity and units from StationXML
+DOC-001	VERIFIED	2026-12-22	FDSNWS Dataselect Web Service Documentation, Version 1
+DOC-002	VERIFIED	2026-12-22	FDSNWS Station Web Service Documentation, Version 1
+DOC-003	VERIFIED	2026-12-22	MUSTANG Metrics Web Service Documentation, Version 1 — current availability-service notice
+DATA-001	PARTIALLY_VERIFIED	2026-12-22	Station KKN 3-Component Broadband Waveform for 26 August 2026 (miniSEED); listed within *Public Data
+R-AREA-001	open	2026-12-22	Seismic signatures of slope collapse
+R-AREA-002	open	2026-12-22	Distinguishing slope collapse from earthquakes
+R-AREA-003	open	2026-12-22	Seismic background noise
+R-AREA-004	open	2026-12-22	Seismic event detection methods
+R-AREA-005	open	2026-12-22	Machine learning for seismic classification
+R-AREA-006	open	2026-12-22	Cross-site generalization
+R-AREA-007	open	2026-12-22	Probability calibration and alarm evaluation
+R-AREA-008	open	2026-12-22	Slope-collapse precursor research
+OUT-001	COMPLETED	2026-12-22	Project memory and operating architecture
+S-001	log	2026-12-22	Project initialization and architecture setup | Establish a persistent project-memory architecture for an approximately eight-week research project.
+S-002	log	2026-12-22	Project-memory verification; ready for scientific feasibility investigation | Verify persistent project memory and align current status records with the active project phase.
+S-003	log	2026-12-22	Stage 0 — Scientific and Data Feasibility | Begin project work by checking the documented route for KKN waveform and station-response access.
+S-004	log	2026-12-22	Stage 0 — Scientific and Data Feasibility | Record the owner's preferred working and learning style for the project.
+S-005	log	2026-12-22	Stage 0 — Scientific and Data Feasibility | Cross-check the owner's one-minute KKN waveform retrieval task.
+S-006	log	2026-12-22	Stage 0 — Scientific and Data Feasibility | Record the owner's explicit boundary for tool use and task execution.
+S-007	log	2026-12-22	Stage 0 — Scientific and Data Feasibility | Record the owner's requested bottom-up explanation style and clarify tool permissions.
+S-008	log	2026-12-22	Stage 0 — Scientific and Data Feasibility | Record the owner's standing permission for periodic project-memory maintenance.
+S-009	log	2026-12-22	Stage 0 — Scientific and Data Feasibility.
+S-010	log	2026-12-22	Stage 0 — Scientific and Data Feasibility | Cross-check the owner-run target-minute station-response metadata request.
+S-011	log	2026-12-22	Stage 0 — Scientific and Data Feasibility | Cross-check the owner's unrestricted-time KKN response-metadata query.
+S-012	log	2026-12-22	Stage 0 — Scientific and Data Feasibility | Cross-check the owner's parsed KKN response-field output.
+S-013	log	2026-12-22	Stage 0 — Scientific and Data Feasibility | Identify the current official EarthScope route for measuring archive coverage and gaps.
+S-014	log	2026-12-24	State correction and bookkeeping migration | Corrected stale READY status to the active Stage 0 state and migrated project bookkeeping.
+EXP-001	COMPLETED (access smoke test only)	2026-12-24	NK.KKN 60 s retrieval (owner-run): HTTP 200, 19,968 B, 39 records, BHE/BHN/BHZ 50 Hz; one minute only
+EXP-002	COMPLETED (target-interval metadata access check only)	2026-12-24	Target-minute StationXML (owner-reported): HTTP 200, 158,624 B, BHE/BHN/BHZ 50 Hz, response present
+EXP-003	COMPLETED (unrestricted metadata listing only)	2026-12-24	All-time StationXML (owner-reported): one entry each BHE/BHN/BHZ from 2016-05-22, no end date; stability not proven
+EXP-004	COMPLETED (owner-reported response-field inspection)	2026-12-24	Response (owner-reported): 15 stages, m/s to counts, 6.36672E8 at 0.05 Hz, same on all 3 components
+DOC-003	VERIFIED	2026-12-24	EarthScope availability service and gap/availability metrics out since 2026-07-27

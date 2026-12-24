@@ -1,0 +1,9 @@
+D-001	Overall project deliverable	ACCEPTED	2026-12-22T00:00:00Z	records/decisions/D-001.md
+D-002	Project working-time constraint	ACCEPTED	2026-12-22T00:00:00Z	records/decisions/D-002.md
+D-003	Adaptive research workflow	ACCEPTED	2026-12-22T00:00:00Z	records/decisions/D-003.md
+D-004	Persistent project-memory architecture	ACCEPTED	2026-12-22T00:00:00Z	records/decisions/D-004.md
+D-005	Teaching and understanding protocol	MODIFIED (see D-006)	2026-12-22T00:00:00Z	records/decisions/D-005.md
+D-006	Task-first and efficient research collaboration	MODIFIED (see D-007)	2026-12-22T00:00:00Z	records/decisions/D-006.md
+D-007	Owner-controlled tools and task execution	MODIFIED (see D-009)	2026-12-22T00:00:00Z	records/decisions/D-007.md
+D-008	Bottom-up explanations	ACCEPTED	2026-12-22T00:00:00Z	records/decisions/D-008.md
+D-009	Periodic project-memory maintenance	ACCEPTED	2026-12-22T00:00:00Z	records/decisions/D-009.md

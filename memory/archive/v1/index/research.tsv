@@ -1,0 +1,16 @@
+EXP-001	One-minute NK.KKN waveform retrieval smoke test	COMPLETED (access smoke test only)	2026-12-22T00:00:00Z	records/research/EXP-001.md
+EXP-002	Target-minute NK.KKN response-metadata retrieval	COMPLETED (target-interval metadata access check only)	2026-12-22T00:00:00Z	records/research/EXP-002.md
+EXP-003	Unrestricted-time NK.KKN channel/response epoch listing	COMPLETED (unrestricted metadata listing only)	2026-12-22T00:00:00Z	records/research/EXP-003.md
+EXP-004	Read KKN response sensitivity and units from StationXML	COMPLETED (owner-reported response-field inspection)	2026-12-22T00:00:00Z	records/research/EXP-004.md
+DOC-001	FDSNWS Dataselect Web Service Documentation, Version 1	VERIFIED	2026-12-22T00:00:00Z	records/research/DOC-001.md
+DOC-002	FDSNWS Station Web Service Documentation, Version 1	VERIFIED	2026-12-22T00:00:00Z	records/research/DOC-002.md
+DOC-003	MUSTANG Metrics Web Service Documentation, Version 1 — current availability-service notice	VERIFIED	2026-12-22T00:00:00Z	records/research/DOC-003.md
+DATA-001	Station KKN 3-Component Broadband Waveform for 26 August 2026 (miniSEED); listed within *Public Data	PARTIALLY_VERIFIED	2026-12-22T00:00:00Z	records/research/DATA-001.md
+R-AREA-001	Seismic signatures of slope collapse	open	2026-12-22T00:00:00Z	records/research/R-AREA-001.md
+R-AREA-002	Distinguishing slope collapse from earthquakes	open	2026-12-22T00:00:00Z	records/research/R-AREA-002.md
+R-AREA-003	Seismic background noise	open	2026-12-22T00:00:00Z	records/research/R-AREA-003.md
+R-AREA-004	Seismic event detection methods	open	2026-12-22T00:00:00Z	records/research/R-AREA-004.md
+R-AREA-005	Machine learning for seismic classification	open	2026-12-22T00:00:00Z	records/research/R-AREA-005.md
+R-AREA-006	Cross-site generalization	open	2026-12-22T00:00:00Z	records/research/R-AREA-006.md
+R-AREA-007	Probability calibration and alarm evaluation	open	2026-12-22T00:00:00Z	records/research/R-AREA-007.md
+R-AREA-008	Slope-collapse precursor research	open	2026-12-22T00:00:00Z	records/research/R-AREA-008.md
