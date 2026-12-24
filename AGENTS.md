@@ -15,9 +15,9 @@
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
 - phase: Stage 0 - scientific and data feasibility (in progress)
-- task: Stage 0: manifest, coverage, gaps, responses, sources and data facts generated
-- blocker: Historical continuous coverage, response stability and evaluation scope remain unverified
-- next: Draft evaluation_scope.md with proposed dates, prior exposure and owner approval pending
+- task: Stage 0: nine calibration candidates coverage-assessed; 106/126 strict daily passes, gaps and boundary flags retained provisionally
+- blocker: Exact joint usable time and boundary reconciliation pending; report-only coverage, response stability and final scope approval remain open
+- next: Check first report-only candidate 2020-08-10 to 2020-08-24 for coverage only; keep signals sealed from tuning. Reconcile calibration gap masks and boundaries before final exposure estimates.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
