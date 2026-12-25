@@ -14,10 +14,10 @@
 
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
-- phase: Stage 1 — Instrument correction feasibility (approved scoped Gate 0)
-- task: Scoped Gate 0 approved (D-012). Owner plans to create sibling stage_one/; no Stage 1 experiment run yet.
-- blocker: Stage 1 response-removal and physical comparability checks not yet run. Integrate time guard into actual training/calibration loaders before training or tuning. Original continuous 2026 census remains unverified under approved scoped Gate 0.
-- next: Owner creates stage_one/; then guide owner through the first eligible-window counts-to-velocity experiment and document units and PSD checks.
+- phase: Stage 1 — Instrument correction feasibility (scoped Gate 0 approved under D-012)
+- task: Owner created stage_one/; metadata matching and exploratory raw PSD checks reported in E-011/E-012. Three component normalized response magnitude curves coincide on sampled grid. No real response removal validated.
+- blocker: Absolute gain/phase and representative epoch checks pending; actual loader guard integration required before tuning or training. Stage 1 proposed gates unapproved; full continuous 2026 census unverified.
+- next: Read E-012 and its handoff note. Next one small step: explain and compare absolute response magnitude and phase for the three components using metadata only. Then check representative epochs and integrate the loader guard before parameter tuning.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
