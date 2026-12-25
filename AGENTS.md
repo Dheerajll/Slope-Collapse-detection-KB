@@ -14,10 +14,10 @@
 
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
-- phase: Stage 0 - scientific and data feasibility (in progress)
-- task: Stage 0: calibration and report-only candidates coverage-assessed, 106/126 and 104/126 strict daily passes respectively; provisional
-- blocker: Joint usable durations, boundary handling, consistent coverage criteria, response stability and final scope approval remain open
-- next: NEXT SESSION TODO: Start with 2023-03-21 saved headers; calculate joint BHE/BHN/BHZ usable time and reconcile boundary timing. Extend to both partitions, then review uniform coverage criteria with owner before tuning.
+- phase: Stage 1 — Instrument correction feasibility (approved scoped Gate 0)
+- task: Scoped Gate 0 approved (D-012). Owner plans to create sibling stage_one/; no Stage 1 experiment run yet.
+- blocker: Stage 1 response-removal and physical comparability checks not yet run. Integrate time guard into actual training/calibration loaders before training or tuning. Original continuous 2026 census remains unverified under approved scoped Gate 0.
+- next: Owner creates stage_one/; then guide owner through the first eligible-window counts-to-velocity experiment and document units and PSD checks.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
