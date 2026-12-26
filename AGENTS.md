@@ -14,10 +14,10 @@
 
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
-- phase: Stage 1 — Instrument correction feasibility (scoped Gate 0 approved under D-012)
-- task: Owner created stage_one/; metadata matching and exploratory raw PSD checks reported in E-011/E-012. Three component normalized response magnitude curves coincide on sampled grid. No real response removal validated.
-- blocker: Absolute gain/phase and representative epoch checks pending; actual loader guard integration required before tuning or training. Stage 1 proposed gates unapproved; full continuous 2026 census unverified.
-- next: Read E-012 and its handoff note. Next one small step: explain and compare absolute response magnitude and phase for the three components using metadata only. Then check representative epochs and integrate the loader guard before parameter tuning.
+- phase: Stage 1 closed as scoped feasibility study under D-018; Stage 2 planning pending
+- task: Stage 1 artifacts checked by owner; Filter C remains provisional. No bulk correction approved.
+- blocker: Stage 2 scope, preprocessing and feature-development gates await owner decisions.
+- next: Review Stage 2 objectives and protected splits; propose a scoped preprocessing and feature-development plan for owner approval.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
