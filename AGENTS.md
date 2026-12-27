@@ -17,7 +17,7 @@
 - phase: Stage 1 closed as scoped feasibility study under D-018; Stage 2 planning pending
 - task: Stage 1 artifacts checked by owner; Filter C remains provisional. No bulk correction approved.
 - blocker: Stage 2 scope, preprocessing and feature-development gates await owner decisions.
-- next: Review Stage 2 objectives and protected splits; propose a scoped preprocessing and feature-development plan for owner approval.
+- next: Specify causal Stage 2 STA/LTA implementation and calibration benchmark; obtain approval for exact eligible intervals, matching rules and thresholds before owner-run waveform tests.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
