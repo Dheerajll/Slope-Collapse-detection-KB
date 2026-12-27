@@ -14,10 +14,10 @@
 
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
-- phase: Stage 1 closed as scoped feasibility study under D-018; Stage 2 planning pending
-- task: Stage 1 artifacts checked by owner; Filter C remains provisional. No bulk correction approved.
-- blocker: Stage 2 scope, preprocessing and feature-development gates await owner decisions.
-- next: Specify causal Stage 2 STA/LTA implementation and calibration benchmark; obtain approval for exact eligible intervals, matching rules and thresholds before owner-run waveform tests.
+- phase: Stage 2 detector comparison design
+- task: Initial synthetic comparison reported in E-015; all three detected both example injections. Design a broader synthetic benchmark.
+- blocker: Exact detector implementation, benchmark allocation and waveform access remain unapproved; smaller-event catalogue coverage unresolved.
+- next: Design independent synthetic noise calibration and multi-seed sensitivity tests at matched candidate rates before proposing any KKN waveform experiment.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
