@@ -14,10 +14,10 @@
 
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
-- phase: Stage 2 limited KKN exploratory pilot
-- task: Owner to save and run the provided pilot_kkn_detectors.py script, then share output for review. Stage 1 correction interface supplied by owner; runtime checks pending.
-- blocker: Pilot results and runtime verification pending. No final detector selection or bulk processing approved; smaller-event catalogue access remains unresolved.
-- next: Review owner-run two-window A/B/C pilot output, exposure and trigger summaries under D-024; propose next step for owner approval.
+- phase: Stage 2 synthetic parameter screening results review
+- task: Owner reported screen_detector_settings.py finished all 48 recordings and saved 216 configurations. Review screening_summary.csv next; output metrics have not been shared.
+- blocker: Need screening_summary.csv and confirmation of corrected SC labels/SNR validation before interpreting results. No real-data expansion or final detector selection approved.
+- next: Review the 216-row synthetic screening summary under D-028. Compare recall, noise triggers/hour and delays; keep several provisional configurations. Then build recording_preparation.py for guarded KKN reads, correction and trimming. Verify padding and day boundaries under approved scope, compare settings on approved real calibration, freeze, then evaluate protected events.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
