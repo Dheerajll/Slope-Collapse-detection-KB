@@ -14,10 +14,10 @@
 
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
-- phase: Stage 2 detector comparison design
-- task: Initial synthetic comparison reported in E-015; all three detected both example injections. Design a broader synthetic benchmark.
-- blocker: Exact detector implementation, benchmark allocation and waveform access remain unapproved; smaller-event catalogue coverage unresolved.
-- next: Design independent synthetic noise calibration and multi-seed sensitivity tests at matched candidate rates before proposing any KKN waveform experiment.
+- phase: Stage 2 limited KKN exploratory pilot
+- task: Owner to save and run the provided pilot_kkn_detectors.py script, then share output for review. Stage 1 correction interface supplied by owner; runtime checks pending.
+- blocker: Pilot results and runtime verification pending. No final detector selection or bulk processing approved; smaller-event catalogue access remains unresolved.
+- next: Review owner-run two-window A/B/C pilot output, exposure and trigger summaries under D-024; propose next step for owner approval.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
