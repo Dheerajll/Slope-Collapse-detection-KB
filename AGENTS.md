@@ -15,9 +15,9 @@
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
 - phase: Stage 2 synthetic parameter screening results review
-- task: Owner reported screen_detector_settings.py finished all 48 recordings and saved 216 configurations. Review screening_summary.csv next; output metrics have not been shared.
-- blocker: Need screening_summary.csv and confirmation of corrected SC labels/SNR validation before interpreting results. No real-data expansion or final detector selection approved.
-- next: Review the 216-row synthetic screening summary under D-028. Compare recall, noise triggers/hour and delays; keep several provisional configurations. Then build recording_preparation.py for guarded KKN reads, correction and trimming. Verify padding and day boundaries under approved scope, compare settings on approved real calibration, freeze, then evaluate protected events.
+- task: Owner-run recording_preparation.py passed on one D-024 interval: 00:08–00:22 UTC with 480 s padding, returning 42000 finite 50 Hz samples per channel. Day-start timestamp included; adjacent-day join untested.
+- blocker: Cross-midnight padded reads would extend beyond D-024's four approved half-hour windows; obtain explicit owner approval before any such read. Owner output review did not independently validate corrected waveform values.
+- next: Ask owner whether to authorize one exact adjacent-day calibration interval for guarded boundary testing or defer cross-midnight testing; then provide owner-run instructions within that scope.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
