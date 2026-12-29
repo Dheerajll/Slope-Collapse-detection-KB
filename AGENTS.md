@@ -15,9 +15,9 @@
 ## Now
 - goal: balanced research + offline prototype detecting SC (slope collapse) vs EQ and NO at NK.KKN
 - phase: Stage 2 synthetic parameter screening results review
-- task: Owner-run recording_preparation.py passed on one D-024 interval: 00:08–00:22 UTC with 480 s padding, returning 42000 finite 50 Hz samples per channel. Day-start timestamp included; adjacent-day join untested.
-- blocker: Cross-midnight padded reads would extend beyond D-024's four approved half-hour windows; obtain explicit owner approval before any such read. Owner output review did not independently validate corrected waveform values.
-- next: Ask owner whether to authorize one exact adjacent-day calibration interval for guarded boundary testing or defer cross-midnight testing; then provide owner-run instructions within that scope.
+- task: Owner-run preparation passed the one D-031 cross-midnight test: 2021-01-12/13, 480 s padding, 48000 samples per channel, one agreeing duplicate boundary sample each. Review is limited to this single case.
+- blocker: The D-031 one-off test does not establish behavior at all daily boundaries. D-024 only authorizes its two 30-minute Stage 2 pilot windows; any additional waveform interval or bulk calibration comparison needs explicit owner scope approval.
+- next: Run paired SNR injection trials at identical arrival times for 27 nearby settings around each method's lowest-candidate-rate KKN shortlist result: A rank 3, B rank 1, C rank 1. Compare both injected-window hits and incremental hits against baseline; keep candidate rate distinct from false-alarm rate.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
