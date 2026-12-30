@@ -17,7 +17,7 @@
 - phase: Stage 2 synthetic parameter screening results review
 - task: Owner-run preparation passed the one D-031 cross-midnight test: 2021-01-12/13, 480 s padding, 48000 samples per channel, one agreeing duplicate boundary sample each. Review is limited to this single case.
 - blocker: The D-031 one-off test does not establish behavior at all daily boundaries. D-024 only authorizes its two 30-minute Stage 2 pilot windows; any additional waveform interval or bulk calibration comparison needs explicit owner scope approval.
-- next: Run paired SNR injection trials at identical arrival times for 27 nearby settings around each method's lowest-candidate-rate KKN shortlist result: A rank 3, B rank 1, C rank 1. Compare both injected-window hits and incremental hits against baseline; keep candidate rate distinct from false-alarm rate.
+- next: Owner-run 2021-01-12 injected-only waveform/candidate-boundary comparison at SNR 0 and 6 dB for A/B/C using the saved working settings and 30 s merge gap; inspect duration recovery and candidate boundaries, then adjust ON/OFF while holding other parameters fixed.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
