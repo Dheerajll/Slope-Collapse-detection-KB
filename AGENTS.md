@@ -17,7 +17,7 @@
 - phase: Stage 2 synthetic parameter screening results review
 - task: Owner-run preparation passed the one D-031 cross-midnight test: 2021-01-12/13, 480 s padding, 48000 samples per channel, one agreeing duplicate boundary sample each. Review is limited to this single case.
 - blocker: The D-031 one-off test does not establish behavior at all daily boundaries. D-024 only authorizes its two 30-minute Stage 2 pilot windows; any additional waveform interval or bulk calibration comparison needs explicit owner scope approval.
-- next: Owner-run 2021-01-12 injected-only waveform/candidate-boundary comparison at SNR 0 and 6 dB for A/B/C using the saved working settings and 30 s merge gap; inspect duration recovery and candidate boundaries, then adjust ON/OFF while holding other parameters fixed.
+- next: Complete the owner-authorized reversible curation pass across Stage 0–2: inventory reusable scripts and evidence, define canonical versus archive paths, move only verified historical/superseded items with a manifest, update all affected memory and README paths, then verify the map before resuming Stage 2 threshold tuning.
 
 ## Rules
 - Owner approves every decision; discussion or a good result is not approval.
